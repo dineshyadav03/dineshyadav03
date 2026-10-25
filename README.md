@@ -1,31 +1,42 @@
 # Dinesh Yadav
 
-**Forward Deployed Engineer · AI Engineer**
+**AI Engineer · Forward Deployed Engineer** · Bengaluru
 
-I build and ship real-world AI systems — LLMs, agentic workflows, computer vision, and robotics — and work close to the problem: deploying, debugging, and hardening AI products in production. I also contribute fixes upstream to the open-source tools that power that work.
+I build AI systems that run for real: agents with memory and human approval, retrieval that cites its sources, and models served fast and cheap. I measure what I claim, say what I haven't measured, and fix bugs upstream in the open-source tools I use.
+
+**Now:** building [Token Lens](#now-building) in public: watch an LLM choose each word. Studying inference engineering.
 
 ## Projects
 
-- **[taxcite](https://github.com/dineshyadav03/taxcite)** — citation-grounded RAG over Indian income tax law, implementing all ten standard RAG architectural patterns plus three original ones over a shared retrieval substrate, evaluated against a hand-verified golden set.
-- **[ai-incident-rag](https://github.com/dineshyadav03/ai-incident-rag)** — citation-grounded RAG over real AI/LLM production incident postmortems, with hybrid retrieval, reranking, CI-gated generation quality, and prompt-injection guardrails on free-tier infra.
-- **[fineai](https://github.com/dineshyadav03/fineai)** — full-stack platform for fine-tuning Cohere models on custom datasets, with real API integration and a training dashboard.
+- **[diya](https://github.com/dineshyadav03/diya)**: a personal AI assistant that runs on your own computer. Local LLM (Ollama), tool calling, memory that is reviewed before it is trusted, actions that wait for approval, a Next.js voice UI. About 8,200 tests run on every push; built for a 16 GB laptop with no GPU.
+- **[taxcite](https://github.com/dineshyadav03/taxcite)**: citation-grounded RAG over Indian income-tax law (the 2025 and 1961 Acts) with exact section numbers. Ten standard RAG patterns plus three original ones, evaluated against a hand-verified golden set.
+- **[bloomlens](https://github.com/dineshyadav03/bloomlens)**: flower species from a photo (BioCLIP 2 + Qdrant + a Gemini agent). 82.7% top-1 on a test set evaluated once, with the threshold frozen on a separate dev set first; it declines flowers it doesn't know.
+- **[aegis](https://github.com/dineshyadav03/aegis)**: a 6-stage LangGraph security pipeline with GraphRAG (Neo4j + Voyage AI) over real CVE and MITRE ATT&CK data. 128 tests, 95% coverage. Only one action ever runs without a human.
+- **[ai-incident-rag](https://github.com/dineshyadav03/ai-incident-rag)**: RAG over real AI production postmortems: hybrid retrieval, reranking, a refusal gate, prompt-injection guardrails and a RAGAS evaluation in CI.
+- **[glassbox-md](https://github.com/dineshyadav03/glassbox-md)**: a six-agent pipeline that shows every reasoning step from documents to a ranked differential (educational demo, not for clinical use).
 
-## Merged
+## Open source
 
-- **[pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai/pull/3098)** — fixed org signup returning HTTP 500 instead of 400 for validation errors (weak password, duplicate org, invalid domain)
-- **[zed-industries/zed](https://github.com/zed-industries/zed/pull/62859)** — fixed a multi-monitor DPI window-placement bug
+**Merged**
 
-## In review
+- **[zed-industries/zed](https://github.com/zed-industries/zed/pull/62859)**: fixed window placement on a secondary monitor with different DPI scaling
+- **[home-assistant/core](https://github.com/home-assistant/core/pull/179585)**: added the missing `charged` state to the NUT battery charger integration
+- **[pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai/pull/3098)**: org signup returns 400 instead of 500 for validation errors
+- **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/pull/11908)**: removed an obsolete contribution workflow from the docs
 
-- **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python/pull/1224)** — fixed `ClaudeSDKClient.receive_response()` returning before background agent work finishes
-- **[mlflow/mlflow](https://github.com/mlflow/mlflow/pull/25521)** — fixed a GenAI evaluation-dataset bug where a type mismatch broke Postgres tracking backends
-- **[griptape-ai/griptape](https://github.com/griptape-ai/griptape/pull/2289)** — fixed image/audio MIME-format corruption in the MCP tool integration (approved, pending merge)
-- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/27318)** — fixed `completion_tokens`/`total_tokens` undercount in the server when `n > 1`
-- **[home-assistant/core](https://github.com/home-assistant/core/pull/179585)** — added a missing device-state enum value to the NUT integration
-- **[astral-sh/ruff](https://github.com/astral-sh/ruff/pull/27896)** — fixed a FURB103 lint false positive using type-inference analysis
-- **[ollama/ollama](https://github.com/ollama/ollama/pull/17909)** — fixed a stray environment variable causing spurious 401 errors in the local LLM server
-- **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/pull/11908)** — removed obsolete contribution docs
+**In review**
 
-## Focus areas
+- **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/27318)**: server undercounted `completion_tokens` / `total_tokens` when `n > 1`
+- **[ollama/ollama](https://github.com/ollama/ollama/pull/17909)**: a stray `LLAMA_API_KEY` reached the llama-server subprocess and caused spurious 401s
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow/pull/25521)**: a string `experiment_id` broke evaluation datasets on PostgreSQL (psycopg v3)
+- **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python/pull/1224)**: `receive_response()` returned before background agent work finished
 
-`LLMs` `Agents` `Computer Vision` `Robotics` `AEC` `Developer Tooling`
+## Now building
+
+**Token Lens**: a small language model running in your browser that shows the top next words, their odds, the KV cache filling up, and what temperature really does. Built in public; follow along on [X](https://x.com/dinshydv).
+
+## Focus
+
+`LLM inference` `Agents` `RAG` `Evals` `Computer vision` `Developer tooling`
+
+[X @dinshydv](https://x.com/dinshydv)
