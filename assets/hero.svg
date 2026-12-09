@@ -6,8 +6,8 @@
 @keyframes fall{from{transform:translateY(0)}to{transform:translateY(770px)}}
 .sc{animation:scan 7s linear infinite}
 @keyframes scan{from{transform:translateY(-80px)}to{transform:translateY(440px)}}
-.in{opacity:0;animation:fi 1.2s ease-out .3s forwards}
-.in2{opacity:0;animation:fi 1.2s ease-out .7s forwards}
+.in{animation:fi 1.2s ease-out .3s both}
+.in2{animation:fi 1.2s ease-out .7s both}
 @keyframes fi{from{opacity:0;transform:translateY(8px)}to{opacity:1;transform:none}}
 </style>
 <defs>
