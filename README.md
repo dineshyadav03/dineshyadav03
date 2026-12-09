@@ -21,12 +21,12 @@ I build AI systems that run for real: agents with memory and human approval, ret
 - **[home-assistant/core](https://github.com/home-assistant/core/pull/179585)**: added the missing `charged` state to the NUT battery charger integration
 - **[pipeshub-ai/pipeshub-ai](https://github.com/pipeshub-ai/pipeshub-ai/pull/3098)**: org signup returns 400 instead of 500 for validation errors
 - **[excalidraw/excalidraw](https://github.com/excalidraw/excalidraw/pull/11908)**: removed an obsolete contribution workflow from the docs
+- **[mlflow/mlflow](https://github.com/mlflow/mlflow/pull/25521)**: a string `experiment_id` broke evaluation datasets on PostgreSQL (psycopg v3)
 
 **In review**
 
 - **[ggml-org/llama.cpp](https://github.com/ggml-org/llama.cpp/pull/27318)**: server undercounted `completion_tokens` / `total_tokens` when `n > 1`
 - **[ollama/ollama](https://github.com/ollama/ollama/pull/17909)**: a stray `LLAMA_API_KEY` reached the llama-server subprocess and caused spurious 401s
-- **[mlflow/mlflow](https://github.com/mlflow/mlflow/pull/25521)**: a string `experiment_id` broke evaluation datasets on PostgreSQL (psycopg v3)
 - **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python/pull/1224)**: `receive_response()` returned before background agent work finished
 
 ## Focus
