@@ -18,6 +18,7 @@
 <rect width="300" height="400" fill="url(#dk)"/>
 <text x="24" y="38" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" fill-opacity=".8" letter-spacing=".5">RAG</text>
 <text x="150" y="212" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-size="124" fill="#fff">§</text>
+<text x="150" y="274" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="14" fill="#fff" fill-opacity=".92">Cite it, or don't say it.</text>
 <text x="24" y="316" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">taxcite</text>
 <text x="24" y="338" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">Citation-grounded RAG over Indian</text><text x="24" y="355" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">income-tax law. Every answer traces</text><text x="24" y="372" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">to the exact section.</text>
 </g>

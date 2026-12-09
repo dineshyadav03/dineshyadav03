@@ -18,6 +18,7 @@
 <rect width="300" height="400" fill="url(#dk)"/>
 <text x="24" y="38" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" fill-opacity=".8" letter-spacing=".5">SECURITY</text>
 <path d="M150 112L204 132V180C204 216 176 236 150 246C124 236 96 216 96 180V132Z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M126 176l18 18l32-38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="150" y="274" text-anchor="middle" font-family="Georgia,'Times New Roman',serif" font-style="italic" font-size="14" fill="#fff" fill-opacity=".92">One action alone. The rest waits.</text>
 <text x="24" y="316" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">aegis</text>
 <text x="24" y="338" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">Six-stage LangGraph security pipeline</text><text x="24" y="355" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">over real CVE and ATT&amp;CK data. Only one</text><text x="24" y="372" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">action ever runs without a human.</text>
 </g>
