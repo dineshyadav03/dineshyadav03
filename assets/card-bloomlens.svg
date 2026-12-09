@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+<style>
+.bb{animation-name:dr;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}
+@keyframes dr{to{transform:translate(var(--dx),var(--dy))}}
+.fk{transform-origin:150px 180px;animation:fk 2.6s ease-in-out infinite}@keyframes fk{50%{transform:scale(1,1.08) skewX(-3deg)}}
+.sp{transform-origin:150px 168px;animation:sp 40s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<defs>
+<clipPath id="c"><rect width="300" height="400" rx="20"/></clipPath>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="4"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="300" height="400" fill="#254a38"/>
+<g filter="url(#b)"><ellipse class="bb" style="--dx:12px;--dy:-23px;animation-duration:14s;animation-delay:0s" cx="160" cy="89" rx="82" ry="70" fill="#4d8f65" fill-opacity=".85"/><ellipse class="bb" style="--dx:39px;--dy:39px;animation-duration:14s;animation-delay:-3s" cx="187" cy="257" rx="103" ry="75" fill="#f2a7b8" fill-opacity=".85"/><ellipse class="bb" style="--dx:33px;--dy:38px;animation-duration:17s;animation-delay:-6s" cx="62" cy="222" rx="110" ry="101" fill="#d9c38a" fill-opacity=".85"/><ellipse class="bb" style="--dx:14px;--dy:21px;animation-duration:17s;animation-delay:-9s" cx="38" cy="26" rx="120" ry="117" fill="#2f6b4a" fill-opacity=".85"/></g>
+<rect width="300" height="400" filter="url(#g)" opacity=".16" style="mix-blend-mode:overlay"/>
+<rect width="300" height="400" fill="url(#dk)"/>
+<text x="24" y="38" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" fill-opacity=".8" letter-spacing=".5">VISION</text>
+<g class="sp"><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(0 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(45 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(90 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(135 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(180 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(225 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(270 150 168)"/><ellipse cx="150" cy="138" rx="11" ry="27" fill="#fff" transform="rotate(315 150 168)"/><circle cx="150" cy="168" r="11" fill="#9b4d63"/></g>
+<text x="24" y="316" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">bloomlens</text>
+<text x="24" y="338" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">Flower species from a photo. 82.7% top-1</text><text x="24" y="355" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">on a test set evaluated once; it declines</text><text x="24" y="372" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">flowers it doesn't know.</text>
+</g>
+</svg>

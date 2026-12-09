@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+<style>
+.bb{animation-name:dr;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}
+@keyframes dr{to{transform:translate(var(--dx),var(--dy))}}
+.fk{transform-origin:150px 180px;animation:fk 2.6s ease-in-out infinite}@keyframes fk{50%{transform:scale(1,1.08) skewX(-3deg)}}
+.sp{transform-origin:150px 168px;animation:sp 40s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<defs>
+<clipPath id="c"><rect width="300" height="400" rx="20"/></clipPath>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="7"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="300" height="400" fill="#17338f"/>
+<g filter="url(#b)"><ellipse class="bb" style="--dx:8px;--dy:-14px;animation-duration:19s;animation-delay:0s" cx="198" cy="43" rx="88" ry="90" fill="#3b82f6" fill-opacity=".85"/><ellipse class="bb" style="--dx:5px;--dy:26px;animation-duration:15s;animation-delay:-3s" cx="245" cy="119" rx="121" ry="112" fill="#93c5fd" fill-opacity=".85"/><ellipse class="bb" style="--dx:-7px;--dy:-28px;animation-duration:13s;animation-delay:-6s" cx="134" cy="119" rx="100" ry="82" fill="#6366f1" fill-opacity=".85"/><ellipse class="bb" style="--dx:18px;--dy:25px;animation-duration:13s;animation-delay:-9s" cx="200" cy="179" rx="118" ry="101" fill="#1e40af" fill-opacity=".85"/></g>
+<rect width="300" height="400" filter="url(#g)" opacity=".16" style="mix-blend-mode:overlay"/>
+<rect width="300" height="400" fill="url(#dk)"/>
+<text x="24" y="38" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" fill-opacity=".8" letter-spacing=".5">AGENTS</text>
+<path d="M150 112L202 142V202L150 232L98 202V142Z" fill="#fff" fill-opacity=".14" stroke="#fff" stroke-width="7" stroke-linejoin="round"/><path d="M98 142L150 172L202 142M150 172V232" fill="none" stroke="#fff" stroke-width="7" stroke-linejoin="round"/>
+<text x="24" y="316" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">glassbox-md</text>
+<text x="24" y="338" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">Six agents that show every reasoning</text><text x="24" y="355" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">step from documents to a ranked</text><text x="24" y="372" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">differential. Educational demo.</text>
+</g>
+</svg>

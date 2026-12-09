@@ -1,0 +1,24 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="300" height="400" viewBox="0 0 300 400">
+<style>
+.bb{animation-name:dr;animation-iteration-count:infinite;animation-timing-function:ease-in-out;animation-direction:alternate}
+@keyframes dr{to{transform:translate(var(--dx),var(--dy))}}
+.fk{transform-origin:150px 180px;animation:fk 2.6s ease-in-out infinite}@keyframes fk{50%{transform:scale(1,1.08) skewX(-3deg)}}
+.sp{transform-origin:150px 168px;animation:sp 40s linear infinite}@keyframes sp{to{transform:rotate(360deg)}}
+</style>
+<defs>
+<clipPath id="c"><rect width="300" height="400" rx="20"/></clipPath>
+<filter id="b" x="-30%" y="-30%" width="160%" height="160%"><feGaussianBlur stdDeviation="34"/></filter>
+<filter id="g"><feTurbulence type="fractalNoise" baseFrequency=".85" numOctaves="2" seed="5"/><feColorMatrix values="0 0 0 0 1  0 0 0 0 1  0 0 0 0 1  0 0 0 .55 0"/></filter>
+<linearGradient id="dk" x1="0" y1="0" x2="0" y2="1"><stop offset=".5" stop-color="#000" stop-opacity="0"/><stop offset="1" stop-color="#000" stop-opacity=".62"/></linearGradient>
+</defs>
+<g clip-path="url(#c)">
+<rect width="300" height="400" fill="#10272f"/>
+<g filter="url(#b)"><ellipse class="bb" style="--dx:-3px;--dy:14px;animation-duration:18s;animation-delay:0s" cx="30" cy="187" rx="87" ry="77" fill="#0f766e" fill-opacity=".85"/><ellipse class="bb" style="--dx:-10px;--dy:28px;animation-duration:16s;animation-delay:-3s" cx="150" cy="25" rx="102" ry="102" fill="#38bdf8" fill-opacity=".85"/><ellipse class="bb" style="--dx:26px;--dy:-10px;animation-duration:13s;animation-delay:-6s" cx="133" cy="62" rx="123" ry="111" fill="#164e63" fill-opacity=".85"/><ellipse class="bb" style="--dx:1px;--dy:6px;animation-duration:15s;animation-delay:-9s" cx="149" cy="205" rx="110" ry="79" fill="#5eead4" fill-opacity=".85"/></g>
+<rect width="300" height="400" filter="url(#g)" opacity=".16" style="mix-blend-mode:overlay"/>
+<rect width="300" height="400" fill="url(#dk)"/>
+<text x="24" y="38" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" font-weight="600" fill="#fff" fill-opacity=".8" letter-spacing=".5">SECURITY</text>
+<path d="M150 112L204 132V180C204 216 176 236 150 246C124 236 96 216 96 180V132Z" fill="none" stroke="#fff" stroke-width="8" stroke-linejoin="round"/><path d="M126 176l18 18l32-38" fill="none" stroke="#fff" stroke-width="9" stroke-linecap="round" stroke-linejoin="round"/>
+<text x="24" y="316" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="20" font-weight="600" fill="#fff">aegis</text>
+<text x="24" y="338" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">Six-stage LangGraph security pipeline</text><text x="24" y="355" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">over real CVE and ATT&amp;CK data. Only one</text><text x="24" y="372" font-family="Inter,-apple-system,'Segoe UI',Helvetica,Arial,sans-serif" font-size="12" fill="#fff" fill-opacity=".82">action ever runs without a human.</text>
+</g>
+</svg>
