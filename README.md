@@ -1,19 +1,99 @@
-# Dinesh Yadav
+<div align="center">
 
-**AI Engineer · Forward Deployed Engineer** · Bengaluru
+<img src="assets/banner.svg" alt="Dinesh Yadav: AI Engineer, Forward Deployed Engineer" width="100%"/>
+
+```
+██████╗ ██╗███╗   ██╗███████╗███████╗██╗  ██╗
+██╔══██╗██║████╗  ██║██╔════╝██╔════╝██║  ██║
+██║  ██║██║██╔██╗ ██║█████╗  ███████╗███████║
+██║  ██║██║██║╚██╗██║██╔══╝  ╚════██║██╔══██║
+██████╔╝██║██║ ╚████║███████╗███████║██║  ██║
+╚═════╝ ╚═╝╚═╝  ╚═══╝╚══════╝╚══════╝╚═╝  ╚═╝
+██╗   ██╗ █████╗ ██████╗  █████╗ ██╗   ██╗
+╚██╗ ██╔╝██╔══██╗██╔══██╗██╔══██╗██║   ██║
+ ╚████╔╝ ███████║██║  ██║███████║██║   ██║
+  ╚██╔╝  ██╔══██║██║  ██║██╔══██║╚██╗ ██╔╝
+   ██║   ██║  ██║██████╔╝██║  ██║ ╚████╔╝
+   ╚═╝   ╚═╝  ╚═╝╚═════╝ ╚═╝  ╚═╝  ╚═══╝
+```
+
+![Role](https://img.shields.io/badge/AI_Engineer-22d3ee?style=for-the-badge&labelColor=0b0f1a)
+![Role](https://img.shields.io/badge/Forward_Deployed-a78bfa?style=for-the-badge&labelColor=0b0f1a)
+![Location](https://img.shields.io/badge/Bengaluru-f472b6?style=for-the-badge&labelColor=0b0f1a)
+[![X](https://img.shields.io/badge/X-@dinshydv-ffffff?style=for-the-badge&logo=x&logoColor=white&labelColor=0b0f1a)](https://x.com/dinshydv)
+
+</div>
+
+---
 
 I build AI systems that run for real: agents with memory and human approval, retrieval that cites its sources, and models served fast and cheap. I measure what I claim, say what I haven't measured, and fix bugs upstream in the open-source tools I use.
 
-## Projects
+```text
+   ┌──────────────┐     ┌──────────────┐     ┌──────────────┐     ┌──────────────┐
+   │    BUILD     │ ──▶ │   MEASURE    │ ──▶ │   ADMIT      │ ──▶ │    SHIP      │
+   │ agents · RAG │     │ evals · CI   │     │ what's not   │     │ real systems │
+   │ vision       │     │ golden sets  │     │ measured     │     │ real users   │
+   └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
+```
 
-- **[diya](https://github.com/dineshyadav03/diya)**: a personal AI assistant that runs on your own computer. Local LLM (Ollama), tool calling, memory that is reviewed before it is trusted, actions that wait for approval, a Next.js voice UI. About 8,200 tests run on every push; built for a 16 GB laptop with no GPU.
-- **[taxcite](https://github.com/dineshyadav03/taxcite)**: citation-grounded RAG over Indian income-tax law (the 2025 and 1961 Acts) with exact section numbers. Ten standard RAG patterns plus three original ones, evaluated against a hand-verified golden set.
-- **[bloomlens](https://github.com/dineshyadav03/bloomlens)**: flower species from a photo (BioCLIP 2 + Qdrant + a Gemini agent). 82.7% top-1 on a test set evaluated once, with the threshold frozen on a separate dev set first; it declines flowers it doesn't know.
-- **[aegis](https://github.com/dineshyadav03/aegis)**: a 6-stage LangGraph security pipeline with GraphRAG (Neo4j + Voyage AI) over real CVE and MITRE ATT&CK data. 128 tests, 95% coverage. Only one action ever runs without a human.
-- **[ai-incident-rag](https://github.com/dineshyadav03/ai-incident-rag)**: RAG over real AI production postmortems: hybrid retrieval, reranking, a refusal gate, prompt-injection guardrails and a RAGAS evaluation in CI.
-- **[glassbox-md](https://github.com/dineshyadav03/glassbox-md)**: a six-agent pipeline that shows every reasoning step from documents to a ranked differential (educational demo, not for clinical use).
+## ◢ Projects
 
-## Open source
+### 🪔 [diya](https://github.com/dineshyadav03/diya)
+A personal AI assistant that runs on your own computer. Local LLM (Ollama), tool calling, memory that is reviewed before it is trusted, actions that wait for approval, a Next.js voice UI. About 8,200 tests run on every push; built for a 16 GB laptop with no GPU.
+
+```text
+   you ──▶ [ local LLM · Ollama ] ──▶ proposal ──▶ ⏸  YOUR APPROVAL ──▶ action
+                    │
+                    └──▶ memory ──▶ 🔍 reviewed ──▶ trusted
+```
+
+### 📚 [taxcite](https://github.com/dineshyadav03/taxcite)
+Citation-grounded RAG over Indian income-tax law (the 2025 and 1961 Acts) with exact section numbers. Ten standard RAG patterns plus three original ones, evaluated against a hand-verified golden set.
+
+```text
+   question ──▶ [ 10 standard patterns + 3 original ] ──▶ answer ──▶ § Act · Chapter · Section
+```
+
+### 🌸 [bloomlens](https://github.com/dineshyadav03/bloomlens)
+Flower species from a photo (BioCLIP 2 + Qdrant + a Gemini agent). 82.7% top-1 on a test set evaluated once, with the threshold frozen on a separate dev set first; it declines flowers it doesn't know.
+
+```text
+   📷 photo ──▶ BioCLIP 2 ──▶ Qdrant ──▶ candidates ──▶ Gemini agent ──▶ species
+                                  │
+                                  └── unknown flower? ──▶ ✋ abstain
+```
+
+### 🛡️ [aegis](https://github.com/dineshyadav03/aegis)
+A 6-stage LangGraph security pipeline with GraphRAG (Neo4j + Voyage AI) over real CVE and MITRE ATT&CK data. 128 tests, 95% coverage. Only one action ever runs without a human.
+
+```text
+   INGEST ─▶ DETECT ─▶ CLASSIFY ─▶ REFLECT ─▶ RESPOND ─▶ REPORT
+                           ▲          │
+                           └──────────┘  self-critique loop
+```
+
+### 🔎 [ai-incident-rag](https://github.com/dineshyadav03/ai-incident-rag)
+RAG over real AI production postmortems: hybrid retrieval, reranking, a refusal gate, prompt-injection guardrails and a RAGAS evaluation in CI.
+
+```text
+   query ──▶ hybrid retrieval ──▶ rerank ──▶ refusal gate ──▶ cited answer
+```
+
+### 🧠 [glassbox-md](https://github.com/dineshyadav03/glassbox-md)
+A six-agent pipeline that shows every reasoning step from documents to a ranked differential (educational demo, not for clinical use).
+
+```text
+   documents ──▶ [ agent 1 → 2 → 3 → 4 → 5 → 6 ] ──▶ ranked differential
+                      every step visible
+```
+
+## ◢ Open source
+
+```text
+   ╔═════════════════════════════════════════════╗
+   ║   MERGED  ■ ■ ■ ■ ■          IN REVIEW  □ □ □ ║
+   ╚═════════════════════════════════════════════╝
+```
 
 **Merged**
 
@@ -29,8 +109,20 @@ I build AI systems that run for real: agents with memory and human approval, ret
 - **[ollama/ollama](https://github.com/ollama/ollama/pull/17909)**: a stray `LLAMA_API_KEY` reached the llama-server subprocess and caused spurious 401s
 - **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python/pull/1224)**: `receive_response()` returned before background agent work finished
 
-## Focus
+## ◢ Focus
 
-`LLM inference` `Agents` `RAG` `Evals` `Computer vision` `Developer tooling`
+```text
+   ┌─────────────────┬─────────────┬─────────┬─────────┬───────────────────┬──────────────────┐
+   │  LLM inference  │   Agents    │   RAG   │  Evals  │  Computer vision  │  Developer tools │
+   └─────────────────┴─────────────┴─────────┴─────────┴───────────────────┴──────────────────┘
+```
 
-[X @dinshydv](https://x.com/dinshydv)
+<div align="center">
+
+[![X](https://img.shields.io/badge/follow-@dinshydv-22d3ee?style=for-the-badge&logo=x&labelColor=0b0f1a)](https://x.com/dinshydv)
+
+```text
+   ░▒▓█  thanks for stopping by  █▓▒░
+```
+
+</div>
