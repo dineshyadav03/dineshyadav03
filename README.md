@@ -4,7 +4,7 @@
 
 I build AI systems that run for real: agents with memory and human approval, retrieval that cites its sources, and models served fast and cheap. I measure what I claim, say what I haven't measured, and fix bugs upstream in the open-source tools I use.
 
-**Now:** building [Token Lens](#now-building) in public: watch an LLM choose each word. Studying inference engineering.
+**Now:** studying inference engineering.
 
 ## Projects
 
@@ -30,10 +30,6 @@ I build AI systems that run for real: agents with memory and human approval, ret
 - **[ollama/ollama](https://github.com/ollama/ollama/pull/17909)**: a stray `LLAMA_API_KEY` reached the llama-server subprocess and caused spurious 401s
 - **[mlflow/mlflow](https://github.com/mlflow/mlflow/pull/25521)**: a string `experiment_id` broke evaluation datasets on PostgreSQL (psycopg v3)
 - **[anthropics/claude-agent-sdk-python](https://github.com/anthropics/claude-agent-sdk-python/pull/1224)**: `receive_response()` returned before background agent work finished
-
-## Now building
-
-**Token Lens**: a small language model running in your browser that shows the top next words, their odds, the KV cache filling up, and what temperature really does. Built in public; follow along on [X](https://x.com/dinshydv).
 
 ## Focus
 
