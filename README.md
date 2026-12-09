@@ -18,10 +18,6 @@ I build AI systems that run for real: agents with memory and human approval, ret
 
 <br/>
 
-<img src="assets/ledger.svg" alt="Claims ledger: each project claim, its evidence and status (measured, tested, pilot or unvalidated)" width="100%"/>
-
-<br/>
-
 ## Projects
 
 A selection of AI systems I've built, tested and shipped.
