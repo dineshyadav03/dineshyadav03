@@ -4,7 +4,7 @@
 
 <br/>
 
-**[X @dinshydv](https://x.com/dinshydv)**
+**[X @dinshydv](https://x.com/dinshydv)**  ·  **[LinkedIn](https://www.linkedin.com/in/dinshadv)**
 
 </div>
 
