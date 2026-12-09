@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="assets/banner.svg" alt="Dinesh Yadav: AI Engineer, Forward Deployed Engineer" width="100%"/>
+<img src="assets/hero.svg" alt="Dinesh Yadav: AI Engineer, Forward Deployed Engineer" width="100%"/>
 
 ```
 ██████╗ ██╗███╗   ██╗███████╗███████╗██╗  ██╗
@@ -36,7 +36,21 @@ I build AI systems that run for real: agents with memory and human approval, ret
    └──────────────┘     └──────────────┘     └──────────────┘     └──────────────┘
 ```
 
-## ◢ Projects
+<img src="assets/measure.svg" alt="I measure what I claim" width="100%"/>
+
+<br/>
+
+<img src="assets/cards.svg" alt="Build, measure, ship" width="100%"/>
+
+<br/>
+
+<img src="assets/dots-a.svg" alt="" width="100%"/>
+
+<br/>
+
+<img src="assets/projects.svg" alt="Projects" width="100%"/>
+
+## ◢ The work
 
 ### 🪔 [diya](https://github.com/dineshyadav03/diya)
 A personal AI assistant that runs on your own computer. Local LLM (Ollama), tool calling, memory that is reviewed before it is trusted, actions that wait for approval, a Next.js voice UI. About 8,200 tests run on every push; built for a 16 GB laptop with no GPU.
@@ -87,13 +101,13 @@ A six-agent pipeline that shows every reasoning step from documents to a ranked 
                       every step visible
 ```
 
+<img src="assets/dots-b.svg" alt="" width="100%"/>
+
+<br/>
+
 ## ◢ Open source
 
-```text
-   ╔═════════════════════════════════════════════╗
-   ║   MERGED  ■ ■ ■ ■ ■          IN REVIEW  □ □ □ ║
-   ╚═════════════════════════════════════════════╝
-```
+<img src="assets/opensource.svg" alt="5 merged, 3 in review" width="100%"/>
 
 **Merged**
 
