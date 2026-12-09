@@ -4,8 +4,6 @@
 
 I build AI systems that run for real: agents with memory and human approval, retrieval that cites its sources, and models served fast and cheap. I measure what I claim, say what I haven't measured, and fix bugs upstream in the open-source tools I use.
 
-**Now:** studying inference engineering.
-
 ## Projects
 
 - **[diya](https://github.com/dineshyadav03/diya)**: a personal AI assistant that runs on your own computer. Local LLM (Ollama), tool calling, memory that is reviewed before it is trusted, actions that wait for approval, a Next.js voice UI. About 8,200 tests run on every push; built for a 16 GB laptop with no GPU.
